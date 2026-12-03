@@ -1,12 +1,11 @@
 # Links gratuitos que faltam baixar
 
-São os 72 artigos com versão gratuita e legal que ainda não estão na pasta "Pesquisa carisma" do seu Google Drive (dos 78 gratuitos da lista, 6 você já baixou). Os 18 essenciais vêm primeiro.
+São os 71 artigos com versão gratuita e legal que ainda não estão na pasta "Pesquisa carisma" do seu Google Drive (dos 78 gratuitos da lista, 7 você já baixou). Os 17 essenciais vêm primeiro.
 
 Alguns links abrem direto o PDF; outros abrem a página do artigo, onde há um botão "PDF" ou "Download". Se algum link estiver quebrado, procure o título no Google Acadêmico. Alguns links levam a versões anteriores à publicação (preprints, em sites como OSF ou SSRN), que podem ter pequenas diferenças em relação à versão final da revista; para a avaliação de confiabilidade, prefira a versão final quando houver.
 
-## Essenciais (18)
+## Essenciais (17)
 
-- **Antonakis et al. (2016).** Charisma: An Ill-Defined and Ill-Measured Gift. [Abrir versão gratuita](https://www.annualreviews.org/doi/pdf/10.1146/annurev-orgpsych-041015-062305)
 - **Antonakis et al. (2022).** “Just Words? Just Speeches?” On the Economic Value of Charismatic Leadership. [Abrir versão gratuita](https://iris.unil.ch/bitstreams/541c4771-9641-468b-b757-30d6d8b0521e/download)
 - **Tskhay et al. (2018).** Charisma in everyday life: Conceptualization and validation of the General Charisma Inventory. [Abrir versão gratuita](https://utoronto.scholaris.ca/bitstreams/69d616c9-19c9-4db5-9374-ab2fff23712b/download)
 - **Schjoedt et al. (2010).** The power of charisma - perceived charisma inhibits the frontal executive network of believers in intercessory prayer. [Abrir versão gratuita](https://academic.oup.com/scan/article-pdf/6/1/119/27106476/nsq023.pdf)
